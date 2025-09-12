@@ -1,0 +1,26 @@
+{
+  "title": "Ionospheric Response Characterization During Geomagnetic Disturbances: EISCAT Svalbard Radar Analysis (2007-2008)",
+  "upload_type": "dataset",
+  "description": "Dataset, code, and results for high-latitude ionospheric responses to geomagnetic disturbances using ESR data (Mar 2007 – Feb 2008).",
+  "creators": [
+    {
+      "name": "Adetunji, Emmanuel",
+      "affiliation": "[Your Institution]"
+    }
+  ],
+  "keywords": [
+    "ionosphere",
+    "geomagnetic storms",
+    "EISCAT",
+    "space weather",
+    "foF2"
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/adegbem/ionosphere-esr-analysis-2007"
+    }
+  ]
+}
