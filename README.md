@@ -1,6 +1,6 @@
 # Ionospheric Response Characterization During Geomagnetic Disturbances: EISCAT Svalbard Radar Analysis (2007-2008)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17105377.svg)](https://doi.org/10.5281/zenodo.17105377)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Overview
@@ -8,7 +8,7 @@
 This repository contains the complete dataset, analysis codes, and results for the comprehensive study of high-latitude ionospheric responses to geomagnetic disturbances using EISCAT Svalbard Radar (ESR) data from March 2007 to February 2008.
 
 **Paper Citation:**
-> [Your Name], et al. (2025). "Ionospheric Response Characterization During Geomagnetic Disturbances: EISCAT Svalbard Radar Analysis (2007-2008)." *Journal of Geophysical Research: Space Physics* (submitted).
+> Emmanuel O. Adetunji, et al. (2025). "Ionospheric Response Characterization During Geomagnetic Disturbances: EISCAT Svalbard Radar Analysis (2007-2008)." *Journal of Geophysical Research: Space Physics* (submitted).
 
 ## Key Findings
 
@@ -24,7 +24,7 @@ This repository contains the complete dataset, analysis codes, and results for t
 ```
 ├── data/
 │   ├── processed/
-│   │   ├── combined_ionosphere_data_2007_FINAL.parquet    # Main dataset (475 MB)
+│   │   ├── combined_ionosphere_data_2007_FINAL.parquet    # Main dataset (282 MB)
 │   │   ├── ionosonde_merged_complete.csv                  # Merged ionosonde data
 │   │   └── analysis_summary.json                          # Processing summary
 │   ├── raw/                                               # Original data files
@@ -467,22 +467,15 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-**Primary Author:** [Your Name]  
-**Institution:** [Your Institution]  
-**Email:** [your.email@institution.edu]
+**Primary Author:** Emmanuel O. Adetunji  
+**Institution:** Babcock University  
+**Email:** [adetunjiem@babcock.edu.ng]
 
 For questions about:
 - **Data access**: Open an issue on GitHub
 - **Analysis methods**: See `docs/methodology.md`
 - **Reproducibility**: See `docs/analysis_guide.md`
 - **Collaboration**: Contact primary author
-
-## Funding and Support
-
-This research was supported by:
-- [Funding Source 1]
-- [Funding Source 2]
-- EISCAT Scientific Association
 
 ## Version History
 

@@ -4,15 +4,16 @@ type: dataset
 title: "Ionospheric Response Characterization During Geomagnetic Disturbances: EISCAT Svalbard Radar Analysis (2007-2008)"
 version: 1.0.0
 date-released: 2025-01-20
+doi: "10.5281/zenodo.17105377"
 url: "https://github.com/adegbem/ionosphere-esr-analysis-2007"
 preferred-citation:
   type: article
   authors:
-  - family-names: "[Your Last Name]"
-    given-names: "[Your First Name]"
-    orcid: "https://orcid.org/[your-orcid]"
-  - family-names: "[Supervisor Last Name]"
-    given-names: "[Supervisor First Name]"
+  - family-names: "Adetunji"
+    given-names: "Emmanuel Oluwagbemiga"
+    orcid: "https://orcid.org/0009-0002-9661-3639"
+  - family-names: "David"
+    given-names: "Timothy Wemimo"
   title: "Ionospheric Response Characterization During Geomagnetic Disturbances: EISCAT Svalbard Radar Analysis (2007-2008)"
   journal: "Journal of Geophysical Research: Space Physics"
   year: 2025
