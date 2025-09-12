@@ -110,7 +110,7 @@ print(f"foF2 range: {df['foF2_final'].min():.2f} - {df['foF2_final'].max():.2f} 
 
 ### Main Dataset (`combined_ionosphere_data_2007_FINAL.parquet`)
 
-**Size:** ~475 MB (4,012,489 records)  
+**Size:** ~282 MB (4,012,489 records)  
 **Time Coverage:** March 2007 - February 2008 (11 months)  
 **Spatial Coverage:** EISCAT Svalbard Radar (78.15°N, 16.02°E)  
 **Altitude Range:** 80-500 km  
