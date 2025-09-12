@@ -12,7 +12,7 @@ This repository contains the complete dataset, analysis codes, and results for t
 
 ## Key Findings
 
-- **📊 4+ million ESR measurements** analyzed across 11 months
+- **📊 4+ million ESR measurements** analyzed across 12 months
 - **🌙 Day/night foF2 ratio: 3.0** demonstrating strong solar control
 - **❄️ Summer/winter ratio: 1.73** reflecting polar illumination extremes  
 - **⚡ Storm responses: -18.7% foF2 depression** with 22-hour lag times
